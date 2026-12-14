@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    text-decoration:wavy red overline;
+    letter-spacing: 50px;
+
+}
+
+h3{
+    text-align: start;
+    text-decoration:dotted chocolate line-through;
+    letter-spacing: normal;
+}
+
+p{
+    text-align: left;
+    text-decoration:double blue underline;
+    letter-spacing: 5px;
+}
+
+h2{
+    text-align: justify;
+    text-decoration:dashed greenyellow line-through;
+    letter-spacing: 7.5px;
+
+}
+
+a{
+    text-decoration:red none;
+    letter-spacing: normal;}
