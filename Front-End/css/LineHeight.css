@@ -8,6 +8,7 @@ h1{
 h3{
     text-align: start;
     text-decoration:dotted chocolate line-through;
+    line-height: 5.5px;
 }
 
 p{
