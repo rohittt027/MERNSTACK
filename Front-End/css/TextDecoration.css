@@ -1,0 +1,24 @@
+h1{
+    text-align: center;
+    text-decoration:wavy red overline;
+}
+
+h3{
+    text-align: start;
+    text-decoration:dotted chocolate line-through;
+}
+
+p{
+    text-align: left;
+    text-decoration:double blue underline;
+}
+
+h2{
+    text-align: justify;
+    text-decoration:dashed greenyellow line-through;
+
+}
+
+a{
+    text-decoration:red none;
+}
