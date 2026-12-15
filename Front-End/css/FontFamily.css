@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+    text-decoration:wavy red overline;
+    letter-spacing: 50px;
+    font-size: 50px;
+    font-family: avant garde, didot, sans-serif;
+
+}
+
+h3{
+    text-align: start;
+    text-decoration:dotted chocolate line-through;
+    font-size: medium;
+    font-family: Arial;
+}
+
+p{
+    text-align: left;
+    text-decoration:double blue underline;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2{
+    text-align: justify;
+    text-decoration:dashed greenyellow line-through;
+    font-size: larger;
+    font-family: impact;
+
+}
+
+a{
+    text-decoration:red none;
+    letter-spacing: normal;
+    font-size: 100px;
