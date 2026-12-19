@@ -1,0 +1,51 @@
+*{
+    font-family: 'Courier New';
+    background-color: whitesmoke;
+}
+
+h1,
+h3{
+    color: #b92b27;
+}
+
+
+#login{
+    background-color: #27a1b9;
+    color: white;
+}
+
+#signup{
+    background-color: #b92b27;
+    color: white;
+}
+
+.upvote{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* #myId p{
+    color: red;
+    background-color: yellow;
+} */
+
+div[id="myId"] p{
+    color: aliceblue;
+    background-color: olive;
+}
+
+
+/* Descendant Selector */
+/* p, a{
+    color: purple;
+    background-color: yellow;
+} */
+
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+
+nav ul li a{
+    color: hotpink;
+}
