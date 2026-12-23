@@ -101,3 +101,10 @@ p:active{
     font-weight: bold;
     color: green;
 }
+
+
+/* Chexked Pseudo Class  */
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
