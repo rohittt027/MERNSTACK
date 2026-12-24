@@ -108,3 +108,13 @@ input[type="radio"]:checked + label{
     color: red;
     font-weight: bold;
 }
+
+/* Nth-Of-Type Pseudo Class  */
+
+/* .post:nth-of-type(2){
+    background-color: blanchedalmond;
+} */
+
+div:nth-of-type(2n){
+    background-color: blanchedalmond;
+}
