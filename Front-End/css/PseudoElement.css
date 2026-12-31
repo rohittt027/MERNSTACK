@@ -135,3 +135,11 @@ p::first-line{
 p::selection{
     background-color: rgba(238, 241, 10, 0.984);
 }
+
+h3{
+    background-color: green;
+}
+
+h3{
+    background-color: blue;
+}
